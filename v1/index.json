@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "gerado_em": "2026-12-02T02:34:58Z",
+  "gerado_em": "2026-12-02T02:35:11Z",
   "loterias": {
     "lotofacil": {
       "ultimo_concurso": 3843,
@@ -34,33 +34,33 @@
       }
     },
     "megasena": {
-      "ultimo_concurso": 3092,
-      "data": "2026-11-29",
+      "ultimo_concurso": 3093,
+      "data": "2026-12-01",
       "arquivos": {
         "ultimo": {
           "caminho": "megasena/ultimo.json",
-          "sha256": "ee47af61e241ef24455479b9838814724dcd787fe1e385d3a2e3002f7637545d",
+          "sha256": "99fc435a2c502fb7d74638c2429a22e5ed147b3885e695a995c928d7baad01d3",
           "bytes": 133
         },
         "tabela_geral": {
           "caminho": "megasena/tabela_geral.json",
-          "sha256": "7389c627af37db1db6ab19a45058d390969f7ccbbda91ed5779b25bb993098b6",
-          "bytes": 26933
+          "sha256": "e1eb6eb49ac912cc0f5a36fd079bf4c1d50490a329ff67a8918b7938ae830506",
+          "bytes": 26920
         },
         "historico": {
           "caminho": "megasena/historico.json",
-          "sha256": "cfed93d4aad1b67db5c84ecaa2580279edd7a485bcbb1ae74c4b1f0571426a35",
-          "bytes": 156984
+          "sha256": "985d612445ad47a47935127652e99514bdd921e0da72159101e91652a63e907d",
+          "bytes": 157035
         },
         "ranking_taxa": {
           "caminho": "megasena/ranking_taxa.json",
-          "sha256": "f4c41557631273ada42a91a48eb64cf47578e6914f657583460ff76c57f01ba3",
-          "bytes": 12463
+          "sha256": "148f8e1ffadf43dd4699a2a0031a6628a0c75e9a99d708f5ed10c56072ee4ec3",
+          "bytes": 12465
         },
         "ranking_posicoes": {
           "caminho": "megasena/ranking_posicoes.json",
-          "sha256": "fe463055650685585129d949db96bf4a115dfe4ea30463f41831ef9caede39a0",
-          "bytes": 6640
+          "sha256": "ae4988912ba7f663425e48a6c626b5f3c163c52c96ad2649f1eca154b140f279",
+          "bytes": 6647
         }
       }
     },
