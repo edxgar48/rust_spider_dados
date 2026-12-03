@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "gerado_em": "2026-12-03T02:00:41Z",
+  "gerado_em": "2026-12-03T02:02:04Z",
   "loterias": {
     "lotofacil": {
       "ultimo_concurso": 3844,
@@ -65,33 +65,33 @@
       }
     },
     "quina": {
-      "ultimo_concurso": 7175,
-      "data": "2026-12-01",
+      "ultimo_concurso": 7176,
+      "data": "2026-12-02",
       "arquivos": {
         "ultimo": {
           "caminho": "quina/ultimo.json",
-          "sha256": "49fe62c598a30d809a735ce409156e1f1abf5d9a40ffcdb5e75cd00516dc620f",
-          "bytes": 127
+          "sha256": "382b2e1acb5881b91c8330fba2c5aa4e7f5d10bc34be4f6a11f3a0c731f559c5",
+          "bytes": 126
         },
         "tabela_geral": {
           "caminho": "quina/tabela_geral.json",
-          "sha256": "04366042ab221c7a89f24b0087ae8ad0d8fa571de96b214df23c40a3090d3d86",
-          "bytes": 35980
+          "sha256": "a5f0acb17d804ac42f0434dcf8965ac7af2c87700e0ba2acdad1c463fc2be15b",
+          "bytes": 35977
         },
         "historico": {
           "caminho": "quina/historico.json",
-          "sha256": "8483dd49130ccc19010de3d3c57c70e741e9a5c69e13296ba399ed563cc300f2",
-          "bytes": 339328
+          "sha256": "1f8900b5fb8c1892bf8cfc8f067bfe20fe3eda1ed5d85d72e83f568a6543c744",
+          "bytes": 339375
         },
         "ranking_taxa": {
           "caminho": "quina/ranking_taxa.json",
-          "sha256": "0bd55624792f752a7622d666670d78324a2ee97dca040031e8b554932ca76ccd",
-          "bytes": 16523
+          "sha256": "e69f3722d20f89c681f2dcf4c28173ad9d4eb1ab8edae9104fd096f4953b1f89",
+          "bytes": 16520
         },
         "ranking_posicoes": {
           "caminho": "quina/ranking_posicoes.json",
-          "sha256": "c96bc1a6459092c242f6fd8d54c891c95d5e5d4d3a8332e23d84ed76d930e152",
-          "bytes": 8714
+          "sha256": "278852602718bafe18b850d5728e6235a4478e217288dcb2660f646ef2374b71",
+          "bytes": 8702
         }
       }
     },
