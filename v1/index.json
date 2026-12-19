@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "gerado_em": "2026-12-19T02:00:46Z",
+  "gerado_em": "2026-12-19T02:01:02Z",
   "loterias": {
     "lotofacil": {
       "ultimo_concurso": 3858,
@@ -96,32 +96,32 @@
       }
     },
     "lotomania": {
-      "ultimo_concurso": 3012,
-      "data": "2026-12-16",
+      "ultimo_concurso": 3013,
+      "data": "2026-12-18",
       "arquivos": {
         "ultimo": {
           "caminho": "lotomania/ultimo.json",
-          "sha256": "06a01b47bb0bac204c200cd8a1408232d02db0c2d9cf18d42e8a9505e0107e63",
+          "sha256": "46b618ec19307557f73850ff53a47594d0554ffe447f5b14bd857306f540ccc6",
           "bytes": 189
         },
         "tabela_geral": {
           "caminho": "lotomania/tabela_geral.json",
-          "sha256": "1a7b6c8df4244bdd75fe6fcaf0d2f5c9594a2b483c1fcaacffdaaeead2758e71",
-          "bytes": 44702
+          "sha256": "03132a8db745a345477df91afa473c681f6cf6702ab84261be844f73c9f9fd22",
+          "bytes": 44661
         },
         "historico": {
           "caminho": "lotomania/historico.json",
-          "sha256": "208adc88fb7f45bdcb2bb83a5904fffeceb6dc53a87c7778ef261e3249deb32b",
-          "bytes": 318228
+          "sha256": "c77c08fb9d820c21bb26c5205713220a963fc522e3a89e447f69f1c4ee7c633b",
+          "bytes": 318334
         },
         "ranking_taxa": {
           "caminho": "lotomania/ranking_taxa.json",
-          "sha256": "9782224d848f40ec0569dc7efdca72b5cfabb30f0a4d071e54b766017096cde5",
-          "bytes": 20590
+          "sha256": "1fa8c51ad4c7f4041a427a422627cee75108398bffc1b694d054cf231ce58298",
+          "bytes": 20587
         },
         "ranking_posicoes": {
           "caminho": "lotomania/ranking_posicoes.json",
-          "sha256": "ac06af03a545c212bf8a2f8aececb4efc8d98613b8c06f24cdab1a55c0ad36c0",
+          "sha256": "40d1b8273d4c36df113a2dbd7b66ce2bbc0e991172d95bc0fb877efb30e56d06",
           "bytes": 10797
         }
       }
